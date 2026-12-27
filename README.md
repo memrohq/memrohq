@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/memrohq/memro"><img src="assets/memro-card.svg" width="49%" alt="Memro: long-term memory and coordination for coding agents. One memory every agent recalls, rules shown at every prompt, a live board of every agent. npx memro-cli connect"></a>
-  <a href="https://github.com/memrohq/dock"><img src="assets/dock-card.svg" width="49%" alt="Dock: its own Linux workspace for every coding agent, isolated with gVisor, with SSH, snapshots and tmux, on Linux and WSL2."></a>
+  <a href="https://github.com/memrohq/dock"><img src="assets/dock-card.svg" width="49%" alt="Dock: a workspace of its own for every coding agent, isolated with gVisor, with SSH, snapshots and tmux, on Linux and WSL2."></a>
 </p>
 
 <p align="center">
