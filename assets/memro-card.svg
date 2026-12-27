@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 420" width="620" height="420" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
+<title>Memro: Long-term memory and coordination for coding agents.</title>
+<rect x="1" y="1" width="618" height="418" rx="18" fill="#ffffff" stroke="#e4e2f5" stroke-width="2"/>
+<rect x="1" y="1" width="618" height="8" rx="4" fill="#5746D5"/>
+<text x="44" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" letter-spacing="2" fill="#5746D5" font-weight="700">MEMORY · COORDINATION</text>
+<text x="44" y="118" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="44" fill="#11121a" letter-spacing="-1">Memro</text>
+<text x="44" y="160" font-size="18" fill="#585968">Long-term memory and coordination for coding agents.</text>
+<line x1="44" x2="576" y1="190" y2="190" stroke="#eceaf7"/>
+<text x="44" y="232" font-size="17" fill="#2b2c3a"><tspan fill="#5746D5" font-weight="700">✓</tspan>  One memory every agent recalls, in any tool</text><text x="44" y="262" font-size="17" fill="#2b2c3a"><tspan fill="#5746D5" font-weight="700">✓</tspan>  Rules shown at every prompt: 150 of 150 followed</text><text x="44" y="292" font-size="17" fill="#2b2c3a"><tspan fill="#5746D5" font-weight="700">✓</tspan>  A live board of every agent on every machine</text><text x="44" y="322" font-size="17" fill="#2b2c3a"><tspan fill="#5746D5" font-weight="700">✓</tspan>  Cloud, self-hosted, or 100% local</text>
+<rect x="44" y="350" width="532" height="46" rx="10" fill="#11121a"/>
+<text x="64" y="379" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#ffffff"><tspan fill="#9aa4ff">$ </tspan>npx memro-cli connect</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
+<title>Memro: infrastructure for teams of coding agents</title>
+<defs><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="white" stroke-opacity=".075"/></pattern></defs>
+<rect width="1280" height="360" rx="18" fill="#5746D5"/><rect width="1280" height="360" rx="18" fill="url(#grid)"/>
+<g transform="translate(38 24) scale(.85)"><path fill="white" d="M20 1 39 11 20 21 1 11Z"/><path fill="#c4bfff" d="m1 16 19 10 19-10v6L20 32 1 22Z"/><path fill="#77ebce" d="m1 26 19 10 19-10v5L20 41 1 31Z"/></g>
+<text x="80" y="57" font-size="24" font-weight="650" fill="#fff">memro</text>
+<text x="640" y="128" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2.5" fill="#fff" fill-opacity=".8">MEMORY · COORDINATION · WORKSPACES</text>
+<text x="640" y="196" text-anchor="middle" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="60" fill="#fff" letter-spacing="-1.5">Infrastructure for teams</text>
+<text x="640" y="262" text-anchor="middle" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="60" fill="#fff" letter-spacing="-1.5">of coding agents.</text>
+<text x="640" y="312" text-anchor="middle" font-size="18" fill="#fff" fill-opacity=".88">Claude Code, Codex and the rest: one memory, one board, and a workspace each.</text>
+</svg>
